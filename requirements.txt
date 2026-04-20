@@ -1,0 +1,10 @@
+flask
+flask-sqlalchemy
+opencv-python
+numpy
+tensorflow
+fpdf
+scikit-learn
+gunicorn
+psycopg2-binary
+python-dotenv

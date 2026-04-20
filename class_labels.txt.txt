@@ -1,0 +1,5 @@
+normal
+mild_dysplastic
+moderate_dysplastic
+severe_dysplastic
+carcinoma_in_situ
